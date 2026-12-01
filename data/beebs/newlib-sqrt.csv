@@ -1,0 +1,15 @@
+program,tu,function,demangled,signature,label,has_lpad,kind,in_vtable
+beebs/newlib-sqrt,ef_sqrt,__ieee754_sqrtf,__ieee754_sqrtf,FffE,870529,1,define,0
+beebs/newlib-sqrt,ef_sqrt,benchmark,benchmark,FivE,796407,1,define,0
+beebs/newlib-sqrt,ef_sqrt,initialise_benchmark,initialise_benchmark,FvvE,308871,1,define,0
+beebs/newlib-sqrt,ef_sqrt,verify_benchmark,verify_benchmark,FiiE,566246,1,define,0
+beebs/newlib-sqrt,support/board,initialise_board,initialise_board,FvvE,308871,1,define,0
+beebs/newlib-sqrt,support/board,start_trigger,start_trigger,FvvE,308871,1,define,0
+beebs/newlib-sqrt,support/board,stop_trigger,stop_trigger,FvvE,308871,1,define,0
+beebs/newlib-sqrt,support/main,main,main,FiiPPcE,853561,1,define,0
+beebs/newlib-sqrt,support/main,benchmark,benchmark,FivE,796407,0,declare,0
+beebs/newlib-sqrt,support/main,initialise_benchmark,initialise_benchmark,FivE,796407,0,declare,0
+beebs/newlib-sqrt,support/main,initialise_board,initialise_board,FvvE,308871,0,declare,0
+beebs/newlib-sqrt,support/main,start_trigger,start_trigger,FvvE,308871,0,declare,0
+beebs/newlib-sqrt,support/main,stop_trigger,stop_trigger,FvvE,308871,0,declare,0
+beebs/newlib-sqrt,support/main,verify_benchmark,verify_benchmark,FiiE,566246,0,declare,0

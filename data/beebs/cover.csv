@@ -1,0 +1,17 @@
+program,tu,function,demangled,signature,label,has_lpad,kind,in_vtable
+beebs/cover,libcover,benchmark,benchmark,FivE,796407,1,define,0
+beebs/cover,libcover,initialise_benchmark,initialise_benchmark,FvvE,308871,1,define,0
+beebs/cover,libcover,swi10,swi10,FiiE,566246,1,define,0
+beebs/cover,libcover,swi120,swi120,FiiE,566246,1,define,0
+beebs/cover,libcover,swi50,swi50,FiiE,566246,1,define,0
+beebs/cover,libcover,verify_benchmark,verify_benchmark,FiiE,566246,1,define,0
+beebs/cover,support/board,initialise_board,initialise_board,FvvE,308871,1,define,0
+beebs/cover,support/board,start_trigger,start_trigger,FvvE,308871,1,define,0
+beebs/cover,support/board,stop_trigger,stop_trigger,FvvE,308871,1,define,0
+beebs/cover,support/main,main,main,FiiPPcE,853561,1,define,0
+beebs/cover,support/main,benchmark,benchmark,FivE,796407,0,declare,0
+beebs/cover,support/main,initialise_benchmark,initialise_benchmark,FivE,796407,0,declare,0
+beebs/cover,support/main,initialise_board,initialise_board,FvvE,308871,0,declare,0
+beebs/cover,support/main,start_trigger,start_trigger,FvvE,308871,0,declare,0
+beebs/cover,support/main,stop_trigger,stop_trigger,FvvE,308871,0,declare,0
+beebs/cover,support/main,verify_benchmark,verify_benchmark,FiiE,566246,0,declare,0

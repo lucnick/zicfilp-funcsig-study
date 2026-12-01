@@ -1,0 +1,16 @@
+program,tu,function,demangled,signature,label,has_lpad,kind,in_vtable
+beebs/expint,libexpint,benchmark,benchmark,FivE,796407,1,define,0
+beebs/expint,libexpint,expint,expint,FlilE,422942,1,define,0
+beebs/expint,libexpint,foo,foo,FllE,352617,1,define,0
+beebs/expint,libexpint,initialise_benchmark,initialise_benchmark,FvvE,308871,1,define,0
+beebs/expint,libexpint,verify_benchmark,verify_benchmark,FiiE,566246,1,define,0
+beebs/expint,support/board,initialise_board,initialise_board,FvvE,308871,1,define,0
+beebs/expint,support/board,start_trigger,start_trigger,FvvE,308871,1,define,0
+beebs/expint,support/board,stop_trigger,stop_trigger,FvvE,308871,1,define,0
+beebs/expint,support/main,main,main,FiiPPcE,853561,1,define,0
+beebs/expint,support/main,benchmark,benchmark,FivE,796407,0,declare,0
+beebs/expint,support/main,initialise_benchmark,initialise_benchmark,FivE,796407,0,declare,0
+beebs/expint,support/main,initialise_board,initialise_board,FvvE,308871,0,declare,0
+beebs/expint,support/main,start_trigger,start_trigger,FvvE,308871,0,declare,0
+beebs/expint,support/main,stop_trigger,stop_trigger,FvvE,308871,0,declare,0
+beebs/expint,support/main,verify_benchmark,verify_benchmark,FiiE,566246,0,declare,0

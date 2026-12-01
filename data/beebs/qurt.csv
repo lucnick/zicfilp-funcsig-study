@@ -1,0 +1,17 @@
+program,tu,function,demangled,signature,label,has_lpad,kind,in_vtable
+beebs/qurt,libqurt,benchmark,benchmark,FivE,796407,1,define,0
+beebs/qurt,libqurt,initialise_benchmark,initialise_benchmark,FvvE,308871,1,define,0
+beebs/qurt,libqurt,qurt,qurt,FivE,796407,1,define,0
+beebs/qurt,libqurt,qurt_fabs,qurt_fabs,FffE,870529,1,define,0
+beebs/qurt,libqurt,qurt_sqrt,qurt_sqrt,FffE,870529,1,define,0
+beebs/qurt,libqurt,verify_benchmark,verify_benchmark,FiiE,566246,1,define,0
+beebs/qurt,support/board,initialise_board,initialise_board,FvvE,308871,1,define,0
+beebs/qurt,support/board,start_trigger,start_trigger,FvvE,308871,1,define,0
+beebs/qurt,support/board,stop_trigger,stop_trigger,FvvE,308871,1,define,0
+beebs/qurt,support/main,main,main,FiiPPcE,853561,1,define,0
+beebs/qurt,support/main,benchmark,benchmark,FivE,796407,0,declare,0
+beebs/qurt,support/main,initialise_benchmark,initialise_benchmark,FivE,796407,0,declare,0
+beebs/qurt,support/main,initialise_board,initialise_board,FvvE,308871,0,declare,0
+beebs/qurt,support/main,start_trigger,start_trigger,FvvE,308871,0,declare,0
+beebs/qurt,support/main,stop_trigger,stop_trigger,FvvE,308871,0,declare,0
+beebs/qurt,support/main,verify_benchmark,verify_benchmark,FiiE,566246,0,declare,0

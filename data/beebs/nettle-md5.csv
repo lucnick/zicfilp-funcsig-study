@@ -1,0 +1,16 @@
+program,tu,function,demangled,signature,label,has_lpad,kind,in_vtable
+beebs/nettle-md5,md5,_nettle_md5_compress,_nettle_md5_compress,FvPjPKhE,851159,1,define,0
+beebs/nettle-md5,md5,benchmark,benchmark,FivE,796407,1,define,0
+beebs/nettle-md5,md5,initialise_benchmark,initialise_benchmark,FvvE,308871,1,define,0
+beebs/nettle-md5,md5,verify_benchmark,verify_benchmark,FiiE,566246,1,define,0
+beebs/nettle-md5,md5,memcmp,memcmp,FiPKvS0_mE,227988,0,declare,0
+beebs/nettle-md5,support/board,initialise_board,initialise_board,FvvE,308871,1,define,0
+beebs/nettle-md5,support/board,start_trigger,start_trigger,FvvE,308871,1,define,0
+beebs/nettle-md5,support/board,stop_trigger,stop_trigger,FvvE,308871,1,define,0
+beebs/nettle-md5,support/main,main,main,FiiPPcE,853561,1,define,0
+beebs/nettle-md5,support/main,benchmark,benchmark,FivE,796407,0,declare,0
+beebs/nettle-md5,support/main,initialise_benchmark,initialise_benchmark,FivE,796407,0,declare,0
+beebs/nettle-md5,support/main,initialise_board,initialise_board,FvvE,308871,0,declare,0
+beebs/nettle-md5,support/main,start_trigger,start_trigger,FvvE,308871,0,declare,0
+beebs/nettle-md5,support/main,stop_trigger,stop_trigger,FvvE,308871,0,declare,0
+beebs/nettle-md5,support/main,verify_benchmark,verify_benchmark,FiiE,566246,0,declare,0

@@ -1,0 +1,17 @@
+program,tu,function,demangled,signature,label,has_lpad,kind,in_vtable
+beebs/nbody,nbody,benchmark,benchmark,FivE,796407,1,define,0
+beebs/nbody,nbody,bodies_energy,bodies_energy,FdP4bodyjE,952944,1,define,0
+beebs/nbody,nbody,initialise_benchmark,initialise_benchmark,FvvE,308871,1,define,0
+beebs/nbody,nbody,offset_momentum,offset_momentum,FvP4bodyjE,225437,1,define,0
+beebs/nbody,nbody,verify_benchmark,verify_benchmark,FiiE,566246,1,define,0
+beebs/nbody,nbody,sqrt,sqrt,FddE,511189,0,declare,0
+beebs/nbody,support/board,initialise_board,initialise_board,FvvE,308871,1,define,0
+beebs/nbody,support/board,start_trigger,start_trigger,FvvE,308871,1,define,0
+beebs/nbody,support/board,stop_trigger,stop_trigger,FvvE,308871,1,define,0
+beebs/nbody,support/main,main,main,FiiPPcE,853561,1,define,0
+beebs/nbody,support/main,benchmark,benchmark,FivE,796407,0,declare,0
+beebs/nbody,support/main,initialise_benchmark,initialise_benchmark,FivE,796407,0,declare,0
+beebs/nbody,support/main,initialise_board,initialise_board,FvvE,308871,0,declare,0
+beebs/nbody,support/main,start_trigger,start_trigger,FvvE,308871,0,declare,0
+beebs/nbody,support/main,stop_trigger,stop_trigger,FvvE,308871,0,declare,0
+beebs/nbody,support/main,verify_benchmark,verify_benchmark,FiiE,566246,0,declare,0

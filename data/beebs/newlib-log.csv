@@ -1,0 +1,15 @@
+program,tu,function,demangled,signature,label,has_lpad,kind,in_vtable
+beebs/newlib-log,ef_log,__ieee754_logf,__ieee754_logf,FffE,870529,1,define,0
+beebs/newlib-log,ef_log,benchmark,benchmark,FivE,796407,1,define,0
+beebs/newlib-log,ef_log,initialise_benchmark,initialise_benchmark,FvvE,308871,1,define,0
+beebs/newlib-log,ef_log,verify_benchmark,verify_benchmark,FiiE,566246,1,define,0
+beebs/newlib-log,support/board,initialise_board,initialise_board,FvvE,308871,1,define,0
+beebs/newlib-log,support/board,start_trigger,start_trigger,FvvE,308871,1,define,0
+beebs/newlib-log,support/board,stop_trigger,stop_trigger,FvvE,308871,1,define,0
+beebs/newlib-log,support/main,main,main,FiiPPcE,853561,1,define,0
+beebs/newlib-log,support/main,benchmark,benchmark,FivE,796407,0,declare,0
+beebs/newlib-log,support/main,initialise_benchmark,initialise_benchmark,FivE,796407,0,declare,0
+beebs/newlib-log,support/main,initialise_board,initialise_board,FvvE,308871,0,declare,0
+beebs/newlib-log,support/main,start_trigger,start_trigger,FvvE,308871,0,declare,0
+beebs/newlib-log,support/main,stop_trigger,stop_trigger,FvvE,308871,0,declare,0
+beebs/newlib-log,support/main,verify_benchmark,verify_benchmark,FiiE,566246,0,declare,0

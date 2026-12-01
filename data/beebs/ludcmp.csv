@@ -1,0 +1,16 @@
+program,tu,function,demangled,signature,label,has_lpad,kind,in_vtable
+beebs/ludcmp,libludcmp,benchmark,benchmark,FivE,796407,1,define,0
+beebs/ludcmp,libludcmp,initialise_benchmark,initialise_benchmark,FvvE,308871,1,define,0
+beebs/ludcmp,libludcmp,ludcmp,ludcmp,FiifE,741789,1,define,0
+beebs/ludcmp,libludcmp,ludcmp_fabs,ludcmp_fabs,,,0,define,0
+beebs/ludcmp,libludcmp,verify_benchmark,verify_benchmark,FiiE,566246,1,define,0
+beebs/ludcmp,support/board,initialise_board,initialise_board,FvvE,308871,1,define,0
+beebs/ludcmp,support/board,start_trigger,start_trigger,FvvE,308871,1,define,0
+beebs/ludcmp,support/board,stop_trigger,stop_trigger,FvvE,308871,1,define,0
+beebs/ludcmp,support/main,main,main,FiiPPcE,853561,1,define,0
+beebs/ludcmp,support/main,benchmark,benchmark,FivE,796407,0,declare,0
+beebs/ludcmp,support/main,initialise_benchmark,initialise_benchmark,FivE,796407,0,declare,0
+beebs/ludcmp,support/main,initialise_board,initialise_board,FvvE,308871,0,declare,0
+beebs/ludcmp,support/main,start_trigger,start_trigger,FvvE,308871,0,declare,0
+beebs/ludcmp,support/main,stop_trigger,stop_trigger,FvvE,308871,0,declare,0
+beebs/ludcmp,support/main,verify_benchmark,verify_benchmark,FiiE,566246,0,declare,0

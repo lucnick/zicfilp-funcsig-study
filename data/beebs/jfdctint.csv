@@ -1,0 +1,15 @@
+program,tu,function,demangled,signature,label,has_lpad,kind,in_vtable
+beebs/jfdctint,libjfdctint,benchmark,benchmark,FivE,796407,1,define,0
+beebs/jfdctint,libjfdctint,initialise_benchmark,initialise_benchmark,FvvE,308871,1,define,0
+beebs/jfdctint,libjfdctint,jpeg_fdct_islow,jpeg_fdct_islow,FvvE,308871,1,define,0
+beebs/jfdctint,libjfdctint,verify_benchmark,verify_benchmark,FiiE,566246,1,define,0
+beebs/jfdctint,support/board,initialise_board,initialise_board,FvvE,308871,1,define,0
+beebs/jfdctint,support/board,start_trigger,start_trigger,FvvE,308871,1,define,0
+beebs/jfdctint,support/board,stop_trigger,stop_trigger,FvvE,308871,1,define,0
+beebs/jfdctint,support/main,main,main,FiiPPcE,853561,1,define,0
+beebs/jfdctint,support/main,benchmark,benchmark,FivE,796407,0,declare,0
+beebs/jfdctint,support/main,initialise_benchmark,initialise_benchmark,FivE,796407,0,declare,0
+beebs/jfdctint,support/main,initialise_board,initialise_board,FvvE,308871,0,declare,0
+beebs/jfdctint,support/main,start_trigger,start_trigger,FvvE,308871,0,declare,0
+beebs/jfdctint,support/main,stop_trigger,stop_trigger,FvvE,308871,0,declare,0
+beebs/jfdctint,support/main,verify_benchmark,verify_benchmark,FiiE,566246,0,declare,0

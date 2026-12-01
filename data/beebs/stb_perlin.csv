@@ -1,0 +1,17 @@
+program,tu,function,demangled,signature,label,has_lpad,kind,in_vtable
+beebs/stb_perlin,libstb_perlin,benchmark,benchmark,FivE,796407,1,define,0
+beebs/stb_perlin,libstb_perlin,initialise_benchmark,initialise_benchmark,FvvE,308871,1,define,0
+beebs/stb_perlin,libstb_perlin,stb__perlin_grad,stb__perlin_grad,,,0,define,0
+beebs/stb_perlin,libstb_perlin,stb__perlin_lerp,stb__perlin_lerp,,,0,define,0
+beebs/stb_perlin,libstb_perlin,stb_perlin_noise3,stb_perlin_noise3,FffffiiiE,543539,1,define,0
+beebs/stb_perlin,libstb_perlin,verify_benchmark,verify_benchmark,FiiE,566246,1,define,0
+beebs/stb_perlin,support/board,initialise_board,initialise_board,FvvE,308871,1,define,0
+beebs/stb_perlin,support/board,start_trigger,start_trigger,FvvE,308871,1,define,0
+beebs/stb_perlin,support/board,stop_trigger,stop_trigger,FvvE,308871,1,define,0
+beebs/stb_perlin,support/main,main,main,FiiPPcE,853561,1,define,0
+beebs/stb_perlin,support/main,benchmark,benchmark,FivE,796407,0,declare,0
+beebs/stb_perlin,support/main,initialise_benchmark,initialise_benchmark,FivE,796407,0,declare,0
+beebs/stb_perlin,support/main,initialise_board,initialise_board,FvvE,308871,0,declare,0
+beebs/stb_perlin,support/main,start_trigger,start_trigger,FvvE,308871,0,declare,0
+beebs/stb_perlin,support/main,stop_trigger,stop_trigger,FvvE,308871,0,declare,0
+beebs/stb_perlin,support/main,verify_benchmark,verify_benchmark,FiiE,566246,0,declare,0

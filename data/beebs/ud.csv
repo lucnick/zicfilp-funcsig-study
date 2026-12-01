@@ -1,0 +1,15 @@
+program,tu,function,demangled,signature,label,has_lpad,kind,in_vtable
+beebs/ud,libud,benchmark,benchmark,FivE,796407,1,define,0
+beebs/ud,libud,initialise_benchmark,initialise_benchmark,FvvE,308871,1,define,0
+beebs/ud,libud,ludcmp,ludcmp,FiiiE,205163,1,define,0
+beebs/ud,libud,verify_benchmark,verify_benchmark,FiiE,566246,1,define,0
+beebs/ud,support/board,initialise_board,initialise_board,FvvE,308871,1,define,0
+beebs/ud,support/board,start_trigger,start_trigger,FvvE,308871,1,define,0
+beebs/ud,support/board,stop_trigger,stop_trigger,FvvE,308871,1,define,0
+beebs/ud,support/main,main,main,FiiPPcE,853561,1,define,0
+beebs/ud,support/main,benchmark,benchmark,FivE,796407,0,declare,0
+beebs/ud,support/main,initialise_benchmark,initialise_benchmark,FivE,796407,0,declare,0
+beebs/ud,support/main,initialise_board,initialise_board,FvvE,308871,0,declare,0
+beebs/ud,support/main,start_trigger,start_trigger,FvvE,308871,0,declare,0
+beebs/ud,support/main,stop_trigger,stop_trigger,FvvE,308871,0,declare,0
+beebs/ud,support/main,verify_benchmark,verify_benchmark,FiiE,566246,0,declare,0
